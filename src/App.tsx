@@ -1,10 +1,11 @@
 import { useEffect, useRef, useState } from "react"
-import resumeUrl from "./imports/Karan_Parwani_4th_resume.pdf"
-import portraitUrl from "./imports/20290c02-4688-4d07-be16-721dca7b49df.jpg"
-import portraiturl1 from "./imports/afc40005-8535-4f62-9345-af60e36d0cb6.jpg"
+
 import SpiderLogo from "./components/SpiderLogo"
 import SpideyBot, { triggerSpideyBot } from "./components/SpideyBot"
 
+const resumeUrl = "/Karan_Parwani_4th_resume.pdf";
+const portraiturl1 = "/afc40005-8535-4f62-9345-af60e36d0cb6.jpg";
+const portraitUrl = "/20290c02-4688-4d07-be16-721dca7b49df.jpg";
 type IconName = "arrow" | "down" | "download" | "github" | "linkedin" | "mail" | "phone" | "menu" | "close" | "send" | "external"
 
 interface IconProps {
